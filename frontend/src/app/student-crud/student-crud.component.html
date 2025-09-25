@@ -8,18 +8,18 @@
         <input id="student_name" type="text" formControlName="student_name">
       </div>
       <div>
-        <label for="city">City (Dropdown)</label>
+        <label for="city">City</label>
         <select id="city" formControlName="city">
           <option value="" disabled>Select a city</option>
           <option *ngFor="let city of cities" [value]="city">{{ city }}</option>
         </select>
       </div>
       <div>
-        <label for="address">Address (Textarea)</label>
+        <label for="address">Address</label>
         <textarea id="address" formControlName="address" rows="3"></textarea>
       </div>
       <div>
-        <label for="birth_date">Birth Date (Date Picker)</label>
+        <label for="birth_date">Birth Date</label>
         <input id="birth_date" type="date" formControlName="birth_date">
       </div>
       <div>
